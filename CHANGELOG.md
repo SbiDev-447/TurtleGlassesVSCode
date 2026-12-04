@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.6 (2026-12-04)
+
+### Accessibility
+- Improved contrast across both themes, including syntax, UI text, and terminal colors.
+- Updated palette swatches to reflect the effective theme colors.
+
 ## 0.2.5 (2026-10-01)
 
 ### Light theme
