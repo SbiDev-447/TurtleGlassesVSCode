@@ -21,3 +21,6 @@ CHANGELOG.md
 
 # Internal planning artifacts
 odd/**
+
+# Local release helper
+scripts/release.sh
